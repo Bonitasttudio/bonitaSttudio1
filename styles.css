@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, 18, sans-serif;
+    text-align: center;
+    background-color: #f596f5;
+}
+h1 {
+    font-size: 70px; /* Texto enorme para títulos */
+    color: #f0074d; /* opcional, para destacar */
+}
+
+h2 {
+    font-size: 55px; /* Subtítulos */
+     color: #f0074d; /* opcional, para destacar */
+}
+
+form {
+    font-size: 22px; /* Texto más grande dentro del formulario */
+}
+
+#citasTabla {
+    font-size: 22px; /* Tamaño de texto en la tabla */
+}
+
+
+img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover; /* mantiene la proporción sin deformar */
+  border-radius: 30px; /* opcional, esquinas redondeadas */
+}
+
+
+
+form {
+    margin: 20px auto;
+    padding: 20px;
+    border: 8px solid #f0074d;
+    border-radius: 10px;
+    width: 600px;
+    background-color: #f5600a;
+}
+
+form input, form select, form button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 90%;
+}
+
+.oculto { display: none; }
+
+#citasTabla {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 90%;
+}
+
+#citasTabla th, #citasTabla td {
+    border: 1px solid #ccc;
+    padding: 5px;
+}
